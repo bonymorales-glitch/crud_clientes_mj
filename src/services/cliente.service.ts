@@ -1,6 +1,6 @@
 import {http} from '../lib/http'
 import type {Cliente, ClienteCreateInput, ClienteUpdateInput} from '../type/cliente.interface';
-const PATH = '/cliente';
+const PATH = '/clientes';
 
 export const ClienteService ={
     async getAll(): Promise <Cliente[]>{
